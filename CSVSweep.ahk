@@ -981,6 +981,8 @@ UpdAddMenu(g) {
 
 UpdAbout() {
     if MsgBox(AppName " " AppVersion (A_IsCompiled ? "" : " (running as a script)")
+        . "`n`nIncludes AutoHotkey v2, licensed under the GNU GPL v2. See THIRD-PARTY-NOTICES.txt in the"
+        . " install folder or on the project page."
         . "`n`nhttps://github.com/" AppRepo "`n`nOpen the project page?", "About " AppName, "YesNo Iconi") = "Yes"
         Run("https://github.com/" AppRepo)
 }

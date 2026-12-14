@@ -5,6 +5,7 @@
 # Either way it also writes artifacts\SHA256SUMS.txt, to publish with the release.
 # The version comes from the AppVersion line in CSVSweep.ahk, so the exe, the installer and the update check always agree.
 # Publish both files and SHA256SUMS.txt under these names, tagged v<version>: its update check looks for exactly them.
+# Attach THIRD-PARTY-NOTICES.txt (repo root) to every release too: the About box points to it.
 param(
     [switch]$SkipInstaller
 )

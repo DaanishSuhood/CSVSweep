@@ -27,7 +27,8 @@ repos.
 
 - `CSVSweep.exe` embeds the AutoHotkey interpreter (GPLv2). `THIRD-PARTY-NOTICES.txt` (the notice plus the
   GPLv2 text) is in the repo root and the installer copies it beside `LICENSE.txt`. Keep both; the app's own
-  code stays MIT.
+  code stays MIT. Attach the file to every release too: it is the portable exe's only copy, and the
+  About box points to it.
 - CSVs are parsed by a hand-written state machine: quoted fields, `""` inside quotes, newlines inside fields, and
   a missing final newline. Test all four after touching it.
 - Comma-delimited, UTF-8 only, and no header row: the first row is data and columns are `Col 1…n`. These are
