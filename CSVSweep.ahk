@@ -7,7 +7,7 @@
 ; below, publish.ps1 names the installer from it, and the update check compares
 ; it with the latest GitHub release. Keep it directly above the Let line.
 AppName := "CSVSweep"
-AppVersion := "1.1.0"
+AppVersion := "1.1.1"
 ;@Ahk2Exe-Let U_version = %A_PriorLine~U)^(.+"){1}(.+)".*$~$2%
 ;@Ahk2Exe-SetVersion %U_version%
 
